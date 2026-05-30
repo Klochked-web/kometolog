@@ -1,0 +1,14 @@
+{
+  "name": "kometolog",
+  "version": "1.0.0",
+  "description": "A Netlify-ready project",
+  "main": "index.js",
+  "scripts": {
+    "dev": "echo \"Development server - configure as needed\"",
+    "build": "echo \"Build your project here\"",
+    "start": "echo \"Start your production server here\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
